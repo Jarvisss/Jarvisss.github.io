@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Jiawei Lu"
   avatar           : "ljw_cut.jpg"
-  bio              : "Researcher at Tencent Hunyuan 3D. Ph.D. from Zhejiang University."
-  location         : "Hangzhou, Zhejiang, China"
+  bio              : "Researcher at Tencent Hunyuan 3D.<br>Ph.D. from Zhejiang University."
+  location         : "Shenzhen, Guangdong, China"
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   # googlescholar    : "http://yourfullgooglescholarurl.com"

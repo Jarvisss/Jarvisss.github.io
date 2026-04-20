@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Jiawei Lu"
 title_separator          : "-"
 name                     : &name "Jiawei Lu"
-description              : &description "Ph.D student at Zhejiang University"
+description              : &description "Jiawei Lu (陆佳炜) - Researcher at Tencent Hunyuan 3D. Ph.D. from Zhejiang University. Research interests: AIGC, 3D Vision, Diffusion Models, Text-to-Texture Generation, Image Synthesis."
 url                      : https://jarvisss.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Jarvisss/Jarvisss.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Jiawei Lu"
   avatar           : "ljw_cut.jpg"
-  bio              : "Ph.D student at Zhejiang University"
+  bio              : "Researcher at Tencent Hunyuan 3D. Ph.D. from Zhejiang University."
   location         : "Hangzhou, Zhejiang, China"
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

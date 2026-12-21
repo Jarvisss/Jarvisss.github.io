@@ -29,6 +29,6 @@ publications:
     code: https://github.com/Jarvisss/PoseFuseNet_clean
 ---
 
-I work on **3D generative modeling**, with a focus on generating textures for 3D objects from text. My research also spans 3D vision, diffusion models and image synthesis.
+I work on **3D generative modeling**, with a focus on generating textures for 3D objects from text or images. My research also spans 3D vision, diffusion models and image synthesis.
 
 I received my Ph.D. from the State Key Lab of CAD&CG at Zhejiang University in 2024, advised by [Kun Zhou](http://kunzhou.net/) and [Tianjia Shao](http://tianjiashao.com/).

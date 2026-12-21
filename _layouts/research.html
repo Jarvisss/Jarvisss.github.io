@@ -1,0 +1,55 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/research.css">
+  <link rel="alternate" type="application/atom+xml" href="{{ site.baseurl }}/feed.xml" title="{{ site.title }} Feed">
+</head>
+<body>
+  <main>
+    <header>
+      <img class="portrait" src="{{ site.baseurl }}/images/{{ site.author.avatar }}" alt="Portrait of {{ site.author.name }}" width="184" height="184">
+      <div class="identity">
+        <h1>{{ site.author.name }} <span lang="zh-Hans">陆佳炜</span></h1>
+        <p>Senior Researcher <span>·</span> Tencent Hunyuan 3D</p>
+      </div>
+      <div class="bio">{{ content }}</div>
+      <nav aria-label="Contact">
+        <a href="mailto:{{ site.author.email }}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
+        <details>
+          <summary>Background</summary>
+          <p>I worked at Tencent IEG from December 2023 to November 2025, initially as a research intern until December 2024. I completed my Ph.D. in December 2024.</p>
+          <p>I received my B.S. from Zhejiang University in 2017 and was named a “Future Leader Star” (top 2% in the College of Computer Science and Technology).</p>
+        </details>
+      </nav>
+    </header>
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      {% for item in page.publications %}
+      <article>
+        <a class="figure" href="{{ site.baseurl }}/images/{{ item.image }}" aria-label="Enlarge figure for {{ item.title | escape }}">
+          <img src="{{ site.baseurl }}/images/{{ item.image }}" alt="{{ item.alt | escape }}">
+        </a>
+        <div>
+          <p class="venue">{{ item.venue }}</p>
+          <h3><a href="{{ item.paper }}">{{ item.title | escape }}</a></h3>
+          <p class="authors"><strong>{{ site.author.name }}</strong>, {{ item.coauthors }}</p>
+          <div class="links">
+            <a href="{{ item.paper }}">Paper ↗</a>
+            {% if item.project %}<a href="{{ item.project }}">Project ↗</a>{% endif %}
+            {% if item.code %}<a href="{{ item.code }}">Code ↗</a>{% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+  </main>
+  <footer>© {{ site.time | date: "%Y" }} {{ site.author.name }} <span>{{ site.author.location }}</span></footer>
+  {% if site.analytics.google.tracking_id %}{% include analytics.html %}{% endif %}
+</body>
+</html>

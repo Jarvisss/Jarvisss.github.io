@@ -1,23 +1,34 @@
 ---
+layout: research
 permalink: /
-title: "About me"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+title: "3D Generative Modeling"
+redirect_from:
   - /about/
   - /about.html
+publications:
+  - title: "GenesisTex2: Stable, Consistent and High-Quality Text-to-Texture Generation"
+    coauthors: Yingpeng Zhang, Zengjun Zhao, He Wang, Kun Zhou, Tianjia Shao
+    venue: AAAI 2025
+    image: genestex2.jpg
+    alt: An assortment of 3D characters and buildings textured by GenesisTex2
+    paper: https://arxiv.org/abs/2409.18401
+    project: https://jarvisss.github.io/GenesisTex2Page/
+  - title: Relightable Detailed Human Reconstruction from Sparse Flashlight Images
+    coauthors: Tianjia Shao, He Wang, Yong-Liang Yang, Yin Yang, Kun Zhou
+    venue: IEEE TVCG 2024
+    image: relighting.jpg
+    alt: Reconstructed geometry and appearance of a person under different lighting conditions
+    paper: https://ieeexplore.ieee.org/document/10669838
+    code: https://github.com/Jarvisss/Relightable_human_recon
+  - title: Pose Guided Image Generation from Misaligned Sources via Residual Flow Based Correction
+    coauthors: He Wang, Tianjia Shao, Yin Yang, Kun Zhou
+    venue: AAAI 2022
+    image: pose.jpg
+    alt: Source photographs, target poses and synthesized images of two people
+    paper: https://arxiv.org/pdf/2202.00843.pdf
+    code: https://github.com/Jarvisss/PoseFuseNet_clean
 ---
 
-I'm Jiawei Lu (陆佳炜), currently a senior researcher at **Tencent Hunyuan 3D**, working on 3D Generative Modeling. Previously, I worked at **Tencent IEG** from Dec. 2023 to Nov. 2025 (as a research intern before Dec. 2024).
+I work on **3D generative modeling**, with a focus on generating textures for 3D objects from text. My research also spans 3D vision, diffusion models and image synthesis.
 
-I received my Ph.D. degree from the **State Key Lab of CAD&CG, Zhejiang University** in Dec. 2024, advised by Prof. [Kun Zhou](http://kunzhou.net/) and Prof. [Tianjia Shao](http://tianjiashao.com/). Before that, I received my B.S. degree from Zhejiang University in 2017 (honored as *"Future Leader Star"*, top 2% in the College of Computer Science and Technology).
-
-My research interests lie in **3D Generative Modeling**, including **Texture Generation, 3D Vision, Diffusion Models, and Image Synthesis**.
-
-## Publications
-
-- **GenesisTex2: Stable, Consistent and High-Quality Text-to-Texture Generation** <br> **Jiawei Lu**, Yingpeng Zhang, Zengjun Zhao, He Wang, Kun Zhou, Tianjia Shao <br> AAAI 2025 \| [Paper](https://arxiv.org/abs/2409.18401) \| [Project](https://jarvisss.github.io/GenesisTex2Page/)
-
-- **Relightable Detailed Human Reconstruction from Sparse Flashlight Images** <br> **Jiawei Lu**, Tianjia Shao, He Wang, Yong-Liang Yang, Yin Yang, Kun Zhou <br> IEEE TVCG 2024 \| [Paper](https://ieeexplore.ieee.org/document/10669838) \| [Code](https://github.com/Jarvisss/Relightable_human_recon)
-
-- **Pose Guided Image Generation from Misaligned Sources via Residual Flow Based Correction** <br> **Jiawei Lu**, He Wang, Tianjia Shao, Yin Yang, Kun Zhou <br> AAAI 2022 \| [Paper](https://arxiv.org/pdf/2202.00843.pdf) \| [Code](https://github.com/Jarvisss/PoseFuseNet_clean)
+I received my Ph.D. from the State Key Lab of CAD&CG at Zhejiang University in 2024, advised by [Kun Zhou](http://kunzhou.net/) and [Tianjia Shao](http://tianjiashao.com/).

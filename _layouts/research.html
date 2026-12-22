@@ -32,15 +32,22 @@
       <h2 id="publications">Publications</h2>
       {% for item in page.publications %}
       <article>
+        {% if item.image %}
         <a class="figure" href="{{ site.baseurl }}/images/{{ item.image }}" aria-label="Enlarge figure for {{ item.title | escape }}">
           <img src="{{ site.baseurl }}/images/{{ item.image }}" alt="{{ item.alt | escape }}">
         </a>
+        {% else %}
+        <p class="venue">{{ item.venue }}</p>
+        {% endif %}
         <div>
-          <p class="venue">{{ item.venue }}</p>
+          {% if item.image %}<p class="venue">{{ item.venue }}</p>{% endif %}
           <h3><a href="{{ item.paper }}">{{ item.title | escape }}</a></h3>
-          <p class="authors"><strong>{{ site.author.name }}</strong>, {{ item.coauthors }}</p>
+          {% if item.authors %}
+          {% assign names = item.authors | split: ", " %}
+          <p class="authors">{% for name in names %}{% if name == site.author.name %}<strong>{{ name | escape }}</strong>{% else %}{{ name | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+          {% endif %}
           <div class="links">
-            <a href="{{ item.paper }}">Paper ↗</a>
+            <a href="{{ item.paper }}">{{ item.link_label | default: "Paper" }} ↗</a>
             {% if item.project %}<a href="{{ item.project }}">Project ↗</a>{% endif %}
             {% if item.code %}<a href="{{ item.code }}">Code ↗</a>{% endif %}
           </div>

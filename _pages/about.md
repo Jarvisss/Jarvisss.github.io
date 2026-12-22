@@ -56,6 +56,8 @@ publications:
     paper: https://doi.org/10.1145/3095140.3095178
 ---
 
-I work on **3D generative modeling**, with a focus on generating textures for 3D objects from text or images. My research also spans 3D vision, diffusion models and image synthesis.
+My research lies at the intersection of **generative AI, computer vision, and computer graphics**. I am particularly interested in multimodal generation and spatial intelligence, with the goal of building models that can understand and generate visually rich, spatially consistent, and physically plausible content.
 
-I received my Ph.D. from the State Key Lab of CAD&CG at Zhejiang University in 2024, advised by [Kun Zhou](http://kunzhou.net/) and [Tianjia Shao](http://tianjiashao.com/).
+My experience spans **large-scale generative model training, post-training and alignment, and efficient inference**, with applications in multi-view image generation, 3D texture synthesis, and physically based material estimation.
+
+I received my Ph.D. from the State Key Lab of CAD&CG at Zhejiang University in 2024, advised by Prof. [Kun Zhou](http://kunzhou.net/) and Prof. [Tianjia Shao](http://tianjiashao.com/).

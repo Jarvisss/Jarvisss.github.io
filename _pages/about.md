@@ -7,6 +7,18 @@ redirect_from:
   - /about.html
 publications:
   - title: "CrediTex: View-Level Credit Assignment for Human-Aligned 3D Texturing"
+    authors: Jiayang Sun, Yifei Feng, Jiawei Lu, Xin Huang, Xin Yang, Jinglin Liang, Huaibo Huang, Chunchao Guo
+    openreview:
+      Jiayang Sun: "~Jiayang_Sun4"
+      Yifei Feng: "~Yifei_Feng2"
+      Jiawei Lu: "~Jiawei_Lu1"
+      Xin Huang: "~Xin_Huang13"
+      Xin Yang: "~Xin_Yang12"
+      Jinglin Liang: "~Jinglin_Liang1"
+      Huaibo Huang: "~Huaibo_Huang1"
+      Chunchao Guo: "~Chunchao_Guo1"
+    image: creditex.png
+    alt: Six examples comparing baseline and CrediTex textures across MV-Adapter, Qwen-Image-Edit and Flux.2-klein
     venue: ICLR 2027
     paper: https://openreview.net/forum?id=wqKUSD7HvK
     link_label: OpenReview
